@@ -1,0 +1,24 @@
+/*
+var // Ele é utilizado globalmente
+let // ele é gerando dentro de um escopo
+const // ele é gerado dentro de um escopo porem podemoss armazenar dadoas apenas 1x
+
+*/
+
+
+
+//var cachorro = "kyara";
+//console.log (cachorro);
+
+//let lanche  = "bolovo";
+//console.log (lanche);
+
+//lanche = "misto quente"
+//console.log (lanche);
+
+
+
+//const nome = "dener";
+//console.log (nome);
+
+let nomeSobrenome
