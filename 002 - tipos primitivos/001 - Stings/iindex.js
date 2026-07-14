@@ -1,9 +1,6 @@
-
-
-console.log ('Aqui vai uma strings');
-console.log ("Aqui vai uma strings");
-console.log (`Aqui vai uma strings`);
-
+console.log("Aqui vai uma strings");
+console.log("Aqui vai uma strings");
+console.log(`Aqui vai uma strings`);
 
 /*
 como podemos escrever uma string
@@ -14,3 +11,11 @@ como podemos escrever uma string
 
 */
 
+console.log("************");
+
+/*e
+
+
+
+
+*/

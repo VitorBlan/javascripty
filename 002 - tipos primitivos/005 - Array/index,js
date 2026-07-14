@@ -1,0 +1,2 @@
+console.log(["Dener", "troquatte"]);
+console.log(["Dener", "troquatte"].length);
