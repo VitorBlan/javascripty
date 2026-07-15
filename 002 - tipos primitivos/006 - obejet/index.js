@@ -27,6 +27,8 @@ console.log({
   },
 });
 
+console.log([]);
+
 /*
 propriedade valor , para o proximo 
 
