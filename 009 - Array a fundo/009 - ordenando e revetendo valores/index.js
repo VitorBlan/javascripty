@@ -5,11 +5,9 @@
 // console.log(stringArray.sort((a, b) => a - b).reverse());
 
 /*
-se retorna um valor negativo, o valor de "A" será ordenado antes de "b".
-se retorar 0, a ordenação de "a" e "b" não mudará.
-se retorna um valor positivo, o valor em "bserá ordenado antes de "a"
-
-
+* se retorna um valor negativo, o valor de "A" será ordenado antes de "b".
+* se retorar 0, a ordenação de "a" e "b" não mudará.
+* se retorna um valor positivo, o valor em "bserá ordenado antes de "a"
 
 */
 

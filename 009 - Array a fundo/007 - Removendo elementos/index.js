@@ -10,4 +10,5 @@ console.log(arr);
 
 console.log("shitf =>", arr.shift());
 console.log("pop =>", arr.pop());
+
 console.table(arr);
