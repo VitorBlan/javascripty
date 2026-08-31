@@ -24,6 +24,3 @@ const pedidos = [
 const filterRefrigerante = pedidos.filter((Element, index) => {
   return Element.bebida === "Refrigerante";
 });
-
-console.log(1, pedidos);
-console.log(2, filterRefrigerante);

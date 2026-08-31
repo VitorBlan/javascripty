@@ -28,3 +28,5 @@ pedidos.map((Element, index) => {
 });
 
 console.log(pedidos);
+
+pedidos.filter((Element, index) => {});
