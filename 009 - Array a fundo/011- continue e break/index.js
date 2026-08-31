@@ -1,16 +1,17 @@
 const myArrayObj = [
   {
-    nome: "vitor",
+    nome: "Dener",
     sobrenome: "Gabriel",
   },
   {
-    nome: "luz",
+    nome: "Nay",
     sobrenome: "Gabriel",
   },
   {
     nome: "jose",
     sobrenome: "Gabriel",
   },
+
   {
     nome: "jose 0",
     sobrenome: "Gabriel",
@@ -25,21 +26,16 @@ const myArrayObj = [
     nome: "jose 2",
     sobrenome: "Gabriel",
   },
-
-  {
-    nome: "jose 3",
-    sobrenome: "Gabriel",
-  },
 ];
 
 for (let item of myArrayObj) {
-  if (item.nome === "luz") {
-    console.log("Oi mozão");
+  if (item.nome === "Nay") {
+    console.log("O mozão ta tem esperando ");
     continue;
   }
-  if (item.nome === "jose 1") {
-    console.log("lembrar de enviar um sms");
-  }
 
-  console.log(item);
+  if (item.nome === "jose 1") {
+    console.log("Encontrei o jose 1, vou parar a execução do loop");
+    break;
+  }
 }
