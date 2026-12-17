@@ -1,5 +1,5 @@
-const arry = [1, 2, 3, 4, true, "vitor", "gabriel"];
+const arr = [1, 2, 3, 4, true, "vitor", "gabriel"];
 
-console.table(arry);
-console.log(arry[6]);
-console.log(arry.length);
+console.table(arr);
+console.table(arr.length);
+console.table(arr[6]);
